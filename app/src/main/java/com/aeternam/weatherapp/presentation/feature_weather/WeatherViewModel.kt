@@ -1,4 +1,4 @@
-package com.aeternam.weatherapp.presentation
+package com.aeternam.weatherapp.presentation.feature_weather
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
@@ -25,6 +25,7 @@ class WeatherViewModel @Inject constructor(
     val uiEvent: SharedFlow<WeatherScreenUiEvent> = _uiEvent
 
     init {
+
         getWeather()
     }
 

@@ -1,4 +1,4 @@
-package com.aeternam.weatherapp.presentation.screen
+package com.aeternam.weatherapp.presentation.feature_weather.screen
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
