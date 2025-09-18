@@ -1,0 +1,3 @@
+package com.aeternam.weatherapp.presentation.destinations
+
+data object WeatherBadScreenDestination
