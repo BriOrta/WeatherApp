@@ -22,7 +22,7 @@ object AppModule {
 
     @Provides
     @Singleton
-    fun provideWeatherUseCases( weatherRepository: WeatherRepository) : WeatherUsesCases{
+    fun provideWeatherUseCases(weatherRepository: WeatherRepository) : WeatherUsesCases{
         return WeatherUsesCases(getWeather = GetWeather(weatherRepository));
     }
 
